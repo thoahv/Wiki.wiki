@@ -29,8 +29,9 @@ A Create database (not exist database)#
 
 B. Backup
 1. open new command line (not connect mongodb, backup save to: C:\mongodb\bin\dump\)
-	cd C:\mongodb\bin
+	<pre><code>cd C:\mongodb\bin
 	mongodump --db {new database name}
+</code></pre>
 		Here is the output (e.g)
 			connected to: 127.0.0.1
 			Wed Jan 30 13:55:56 DATABASE: blog       to     dump/blog
@@ -42,15 +43,20 @@ B. Backup
 
 C. Restore
  1. (e.g)Delete database Blog
-	show dbs (show all databae)
-	use Blog
-	db.dropDatabase()
-	show dbs
+
+	<pre><code>
+           show dbs (show all databae)
+	   use Blog
+	   db.dropDatabase()
+	   show dbs
+        </code></pre>
  2. Restore
 	open new command line (not connect mongodb, backup save to: C:\mongodb\bin\dump\)
 	
-	cd C:\mongodb\bin
+	<pre><code>
+        cd C:\mongodb\bin
 	mongorestore directory/database (e.g: mongodbrestore dump/Blog)
+</code></pre>
 
 	Here is the output
 	connected to: 127.0.0.1
