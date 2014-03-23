@@ -1,10 +1,9 @@
-
 * user command line
 full screen window (wmic)
 Note (Mongodb install same: C:\mongodb\bin)
  #A Create database (not exist database)# 
-1. connect mongodb	
-	`C:\mongodb\bin\mongo.exe` 
+1. connect mongodb
+	<pre><code>C:\mongodb\bin\mongo.exe</code></pre>
   		here is the output
 		mongodb version:xxx
 		connect to: your database
