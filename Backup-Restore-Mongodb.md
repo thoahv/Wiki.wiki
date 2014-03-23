@@ -1,7 +1,7 @@
 * user command line
 full screen window (wmic)
 Note (Mongodb install same: C:\mongodb\bin)
- # A Create database (not exist database)#
+ #A Create database (not exist database)# 
 1. connect mongodb	
 	`C:\mongodb\bin\mongo.exe` 
   		here is the output
