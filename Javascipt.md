@@ -1,5 +1,5 @@
 ## Datetime convert int to format datetime	
-var convertIntToString=function(val,format){
+`var convertIntToString=function(val,format){
 		var date=new Date(parseInt(val)*1000);
 		var obj={
 			yyyy : date.getFullYear(),
@@ -11,7 +11,8 @@ var convertIntToString=function(val,format){
 			s : date.getSeconds(),
 			ms : date.getMilliseconds()
 		};
+                var str = '';
 		if(format = "yyyy/mm/dd H:i")
-		    return obj['yyyy'] + '/' + obj['mm'] + '/' + obj['dd'] + ' ' + obj['h'] + ':' + obj['s'];
-			
-	}
+		    str = obj['yyyy'] + '/' + obj['mm'] + '/' + obj['dd'] + ' ' + obj['h'] + ':' + obj['s'];
+		return str;
+	}`
