@@ -41,19 +41,19 @@ Things to know when developing with VietEd
 # **3. Github**
 
  - download code
-	git clone
+	`git clone`
  - status
-	git status
+	`git status`
  - add
-	git add *
-	git add path(modified)
+	`git add *
+	git add path(modified)`
  - commit
-	git commit -a -m 'comment commit'
-	git commit path(file need commit).
+	`git commit -a -m 'comment commit'
+	git commit path(file need commit).`
  - pull	
-	git pull (download file server if modified server)
+	`git pull (download file server if modified server)`
  - push
-	git push (up to server)
+	`git push (up to server)`
 
  - hot key
    B, N
