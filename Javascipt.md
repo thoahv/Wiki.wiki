@@ -1,4 +1,4 @@
-## Datetime convert int to format datetime	
+## int convert to format datetime	
 `var convertIntToString=function(val,format){
 		var date=new Date(parseInt(val)*1000);
 		var obj={
