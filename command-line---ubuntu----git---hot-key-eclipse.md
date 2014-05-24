@@ -37,7 +37,9 @@ Things to know when developing with VietEd
    - Go to previous/next opened File : Alt + <-/->
    - Go to line #x : Ctrl + L
    - Delete current word : Ctrl+Shift+Backspace
-# **3. Git**
+
+# **3. Github**
+
  download code
 	git clone
 status
