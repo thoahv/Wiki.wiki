@@ -37,3 +37,21 @@ Things to know when developing with VietEd
    - Go to previous/next opened File : Alt + <-/->
    - Go to line #x : Ctrl + L
    - Delete current word : Ctrl+Shift+Backspace
+# Git
+ download code
+	git clone
+status
+	git status
+add
+	git add *
+	git add path(modified)
+commit
+	git commit -a -m 'comment commit'
+	git commit path(file need commit).
+pull	
+	git pull (download file server if modified server)
+push
+	git push (up to server)
+
+hot key
+B, N
