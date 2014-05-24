@@ -1,0 +1,42 @@
+compare mogodb and mysql : http://docs.mongodb.org/manual/reference/sql-comparison/
+
+
+$cond['limit'] = 1;
+		
+		//Find element after row
+		//Get iid of next element
+		$order = array('ts'=>1);
+		$cond['order'] = $order;
+		$cond['where'] = array('iid' => array('$gt' => $row['iid']), 'type' => $row['type']);
+		
+		//$r is result of element has max ts
+		$nt = $this->find($cond);
+		
+		//Find element before row
+		///Get iid of prev element
+		$order = array('ts'=>-1);
+		$cond['order'] = $order;
+		$cond['where'] = array('iid' => array('$lt' => $row['iid']), 'type' => $row['type']);
+		
+		//$r is result of element has max ts
+		$pr = $this->find($cond)
+Update
+
+		$where = array('iid' => $row['iid']);
+	            $view = $row['counter']['v']+$key;
+	            $dataUpdate = array('$set' => array('counter.v' => $view));
+	            $r1 = Dao_Node_Story::getInstance()->update($where ,$dataUpdate);
+
+In 		
+		foreach ($storyTypeInt as $i => $v)
+			{
+				$arr[$i]= (int) $i;
+			}
+		//su dung dung kieu, int,string,...
+			where = array('status'=>'queued',
+						   'type' => array('$in' => $arr)
+				);
+findOne
+		$dao = Dao_Node_League::getInstance();
+    		$where = array( 'id' => get_value('id'));
+		$ret=$dao->findOne($where);
