@@ -1,6 +1,6 @@
 command line
 `crontab -e`
- # Each task to run has to be defined through a single line
+# Each task to run has to be defined through a single line
 # indicating with different fields when the task will be run
 # and what command to run for the task
 # 
