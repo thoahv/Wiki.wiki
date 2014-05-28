@@ -18,6 +18,8 @@ Things to know when developing with VietEd
    - tail : tail -f logs/log.txt
    - Reverse command search (Search history): Ctrl + R
    - Find file: find . -name "regex" 
+   - clear content file terminal: sudo vim ...  va :1,$d
+
 
    **Advanced**
    - ln -s src dest : Symlink
