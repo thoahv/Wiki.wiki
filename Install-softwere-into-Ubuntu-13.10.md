@@ -12,4 +12,6 @@
   * Install PHP Development Tools (PDT)
    Help->Install New Software 
    choose: Kepler - http://download.eclipse.org/releases/kepler -> PHP Development Tools (PDT)
+2. System
+ * PHP GD ( process image) 
     
