@@ -19,10 +19,10 @@ compare mogodb and mysql : http://docs.mongodb.org/manual/reference/sql-comparis
 		$pr = $this->find($cond)`
 Update
 
-		`$where = array('iid' => $row['iid']);
+		$where = array('iid' => $row['iid']);
 	            $view = $row['counter']['v']+$key;
 	            $dataUpdate = array('$set' => array('counter.v' => $view));
-	            $r1 = Dao_Node_Story::getInstance()->update($where ,$dataUpdate);`
+	            $r1 = Dao_Node_Story::getInstance()->update($where ,$dataUpdate);
 
 In 		
              `foreach ($storyTypeInt as $i => $v)
