@@ -29,6 +29,8 @@ Things to know when developing with VietEd
    - Terminal : New termnal : Ctrl + Shift + T, Close : Ctrl + Shift + W,  (tương tự Firefox)
    - Scroll Up trong 1 term: Shift + PageUp, 
    - Go to next terminal : Ctrl + Pageup/Down (Giống firefox)
+   - off touchpad: sudo modprobe -r psmouse
+   - on touchpad: sudo modprobe psmouse
    
 # **2. Basic Eclipse short cuts**
 
