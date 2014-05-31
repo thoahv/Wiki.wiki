@@ -31,6 +31,7 @@ Things to know when developing with VietEd
    - Go to next terminal : Ctrl + Pageup/Down (Giống firefox)
    - off touchpad: sudo modprobe -r psmouse
    - on touchpad: sudo modprobe psmouse
+   - Show time on bar: sudo apt-get install indicator-datetime
    
 # **2. Basic Eclipse short cuts**
 
