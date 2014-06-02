@@ -26,16 +26,17 @@ Update
 Like
 
 		   $where = array('name' => array('$regex' => new MongoRegex("/^$key/")));
+In
 
-In 		
-             `foreach ($storyTypeInt as $i => $v)
+		   foreach ($storyTypeInt as $i => $v)
 			{
 				$arr[$i]= (int) $i;
 			}
 		//su dung dung kieu, int,string,...
 			where = array('status'=>'queued',
 						   'type' => array('$in' => $arr)
-				);`
+				);
+
 		
 findOne
 		`$dao = Dao_Node_League::getInstance();
