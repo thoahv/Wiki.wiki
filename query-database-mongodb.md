@@ -23,6 +23,9 @@ Update
 	            $view = $row['counter']['v']+$key;
 	            $dataUpdate = array('$set' => array('counter.v' => $view));
 	            $r1 = Dao_Node_Story::getInstance()->update($where ,$dataUpdate);
+Like
+
+		   $where = array('name' => array('$regex' => new MongoRegex("/^$key/")));
 
 In 		
              `foreach ($storyTypeInt as $i => $v)
@@ -38,3 +41,5 @@ findOne
 		`$dao = Dao_Node_League::getInstance();
     		$where = array( 'id' => get_value('id'));
 		$ret=$dao->findOne($where);`
+
+            
