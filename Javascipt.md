@@ -1,5 +1,5 @@
 ## int convert to format datetime	
-`var convertIntToString=function(val,format){
+    var convertIntToString=function(val,format){
 		var date=new Date(parseInt(val)*1000);
 		var obj={
 			yyyy : date.getFullYear(),
@@ -17,7 +17,39 @@
 		return str;
 	}`
 ## Input text validation number
-`$('#counter__c').keypress(function(e) {
+    $('#counter__c').keypress(function(e) {
             var verified = (e.which == 8 || e.which == undefined || e.which == 0) ? null : String.fromCharCode(e.which).match(/[^0-9]/);
             if (verified) {e.preventDefault();}
-    });`
+    });
+## Ajax Sand-core
+     Note: class: "cl_ajax" o vi tri dau tien
+     < a href="/site/foo" class="cl_ajax btn btn-primary" _cl_get_metadata="hide_me_show_next" >Simple< /a>
+    file: callback.js
+     CL.funcs['vote_err'] = function(a, params, data)
+    {
+    	vote();
+    };
+     CL.funcs['vote_success'] = function(a, params, data)
+    {
+    	vote();
+    };
+    if (typeof CL.metadata.vote_success == 'undefined')
+        CL.metadata.pending_member =
+            {
+                method : 'POST', 
+                callbacks : {
+                    'success' : [
+                        {
+                            func : 'vote_success'
+                        }
+                    ],
+                    'err' : [
+                                 {
+                                     func : 'vote_err'
+                                 }
+                             ],
+                }
+        };
+
+
+
