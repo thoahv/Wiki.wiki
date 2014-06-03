@@ -42,9 +42,7 @@ In
 				);
 Like
 
-		  $dao = Dao_Node_League::getInstance();
-    		$where = array( 'id' => get_value('id'));
-		$ret=$dao->findOne($where);
+		  array('name' => array('$regex' => new MongoRegex("/^$key/"))),
 OR
 
 		 $where = array('$or' => array(
