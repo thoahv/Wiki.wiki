@@ -51,8 +51,10 @@ OR
 					array("iid" => (int)$key), 
 					array('name' => array('$regex' => new MongoRegex("/^$key/"))),
 				));
-		
+## !=
+    $where = array('status' => array('$ne'=>'de-active')
 
+     
 		
 
             
