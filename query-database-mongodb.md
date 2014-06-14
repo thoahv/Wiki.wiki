@@ -29,7 +29,7 @@ Update
 	            $r1 = Dao_Node_Story::getInstance()->update($where ,$dataUpdate);
 Like
 
-		   $where = array('name' => array('$regex' => new MongoRegex("/^$key/")));
+		  array('name' => array('$regex' => new MongoRegex("/.*$key.*/"), '$options'=>'i')),
 In
 
 		   foreach ($storyTypeInt as $i => $v)
