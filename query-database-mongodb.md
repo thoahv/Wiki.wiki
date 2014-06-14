@@ -27,6 +27,9 @@ Update
 	            $view = $row['counter']['v']+$key;
 	            $dataUpdate = array('$set' => array('counter.v' => $view));
 	            $r1 = Dao_Node_Story::getInstance()->update($where ,$dataUpdate);
+                Update All 
+                $r = Dao_Node_Member::getInstance()->update($where1 ,$dataUpdate,  array('multiple' => true));
+                  
 Like
 
 		  array('name' => array('$regex' => new MongoRegex("/.*$key.*/"), '$options'=>'i')),
