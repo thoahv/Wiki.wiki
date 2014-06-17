@@ -14,4 +14,5 @@
    choose: Kepler - http://download.eclipse.org/releases/kepler -> PHP Development Tools (PDT)
 2. System
  * PHP GD ( process image) 
-    
+3. Process minify js
+ * Install : NodeJs and https://github.com/mishoo/UglifyJS2
