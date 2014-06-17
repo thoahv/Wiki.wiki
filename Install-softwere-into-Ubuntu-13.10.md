@@ -39,4 +39,4 @@
           echo "Successful. Output file is $output"
           exit;
 
-   Terminal: /var/www/fun/misc$ ./thoa-minifier.sh
+   Terminal run: /var/www/fun/misc$ ./thoa-minifier.sh
