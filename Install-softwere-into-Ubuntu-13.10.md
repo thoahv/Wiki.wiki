@@ -12,7 +12,31 @@
   * Install PHP Development Tools (PDT)
    Help->Install New Software 
    choose: Kepler - http://download.eclipse.org/releases/kepler -> PHP Development Tools (PDT)
-2. System
+2. System/var/www/fun/misc$ ./thoa-minifier.sh
+
  * PHP GD ( process image) 
 3. Process minify js
  * Install : NodeJs and https://github.com/mishoo/UglifyJS2
+   Create file: 
+         #!/bin/bash
+         export core=/var/www/sand-core
+         export app=/var/www/fun
+         export output=$app/assets/js/all.js
+         export input="$core/assets/js/jquery.js
+         $core/assets/js/3rdparty/swfobject.js
+         $core/assets/bootstrap-3.0.0/dist/js/bootstrap.min.js 
+         $core/assets/js/3rdparty/typeahead.js/typeahead.js 
+         $core/assets/js/plugins/jquery.nicescroll.js"
+         echo '' > tmp
+         echo "uglifyjs $input -o $output" >> tmp 
+         sed ':a;N;$!ba;s/\n/ /g' tmp > uglify-minifier.sh
+         chmod 777 uglify-minifier.sh
+         ./uglify-minifier.sh
+          rm tmp
+          if [ "$1" != "-d" ]; then
+          rm uglify-minifier.sh
+          fi
+          echo "Successful. Output file is $output"
+          exit;
+
+   Terminal: /var/www/fun/misc$ ./thoa-minifier.sh
