@@ -40,3 +40,4 @@
           exit;
 
    Terminal run: /var/www/fun/misc$ ./thoa-minifier.sh
+* minify CSS : https://github.com/fmarcia/UglifyCSS
