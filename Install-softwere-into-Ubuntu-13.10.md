@@ -41,3 +41,4 @@
 
    Terminal run: /var/www/fun/misc$ ./thoa-minifier.sh
 * minify CSS : https://github.com/fmarcia/UglifyCSS
+         Nhu tren Thay doi dong:   echo "uglifyjs $input -o $output" >> tmp  thanh: echo "uglifycss --max-line-len n $input > $output" >> tmp 
