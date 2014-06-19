@@ -10,3 +10,4 @@
         Header set Access-Control-Allow-Origin "*"
       </FilesMatch>
       </IfModule>
+   `sudo service apache2 restart'
