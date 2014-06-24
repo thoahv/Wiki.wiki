@@ -18,6 +18,8 @@
 3. Process minify js
  * Install : NodeJs and https://github.com/mishoo/UglifyJS2
    Create file: /var/www/fun/thoa-minifier.sh
+
+    
          #!/bin/bash
          export core=/var/www/sand-core
          export app=/var/www/fun
