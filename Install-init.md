@@ -24,7 +24,7 @@ http://docs.mongodb.org/manual/tutorial/install-mongodb-on-ubuntu/
     sudo apt-get install php5-dev
     sudo apt-get install php-pear
     sudo apt-get install php5-mongo
-    sudo apt-get install php5-json ( for json response )
+    sudo apt-get install php5-json 
 
 ## with ubuntu 13.10 upgrade from 13.04 
 we have some changed from 2.2 to 2.4
@@ -64,9 +64,16 @@ add "127.0.0.1 fun.local" to /etc/hosts ->
 then restart apache-service
     `sudo service apache2 restart`
 
-# 5. Install php modules/extensions/driver
+# 5. Install mongo-php-driver
 
-    pecl install mongo|apc
+    git clone https://github.com/mongodb/mongo-php-driver.git
+    (goto foder: mongo-php-driver)
+     
+    phpize
+    ./configure
+    make
+    sudo make install
+
     enable extension in /etc/php5/conf.d/php.ini by adding
     extension=mongo.so
     extension=redis.so
@@ -83,7 +90,7 @@ In phpredis location type some command for building source to php extension ( .s
 
 `git clone https://github.com/nicolasff/phpredis`
  goto `phpredis folder`
-type commands
+ type commands
 
     phpize
     ./configuration
@@ -92,11 +99,8 @@ type commands
     make install
   
 # 8. Setup mongoDB custom version
-    sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv 7F0CEB10
-    echo 'deb http://downloads-distro.mongodb.org/repo/ubuntu-upstart dist 10gen' | sudo tee /etc/apt/sources.list.d/mongodb.list
-    sudo apt-get update
-    sudo apt-get install mongodb-org
-    apt-get install mongodb-org=2.6.0 mongodb-org-server=2.6.0 mongodb-org-shell=2.6.0 mongodb-org-mongos=2.6.0 mongodb-org-tools=2.6.0
+   
+ http://docs.mongodb.org/manual/tutorial/install-mongodb-on-ubuntu/
 
     sudo service mongod start
 
@@ -136,5 +140,3 @@ type commands
 
     pear channel-discover pear.firephp.org
     pear install firephp/FirePHPCore
-
-
