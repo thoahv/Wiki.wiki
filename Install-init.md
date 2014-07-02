@@ -20,8 +20,6 @@ http://docs.mongodb.org/manual/tutorial/install-mongodb-on-ubuntu/
     sudo apt-get install apache2,
     sudo apt-get install libapache2-mod-php5,
 
-    sudo apt-get install libapache2-mod-vhost-hash-alias,
-    sudo apt-get install libapache2-mod-php5filter,
     sudo apt-get install php5,
     sudo apt-get install php5-dev,
     sudo apt-get install php-pear,
