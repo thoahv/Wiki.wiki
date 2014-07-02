@@ -51,14 +51,9 @@ enable mods with commands
 
     sudo a2enmod rewrite
     sudo a2enmod headers
-    sudo a2enmod vhosts
-
-## with apache 2.4
-add this line `Require all granted` into all vhost files , at `/etc/apache2/sites-available`
- - insert into <Document></Document>
 
 # 3. Config PHP
-goto `/etc/php5/php.ini` then add this line into php.ini
+goto `/etc/php5/cli/php.ini` then add this line into php.ini
     `short_open_tag=On` - php short tag that's allow you use  `<?` tag , ultil full tag `<?php`
 
 # 4. Config vhost fun.local
