@@ -17,21 +17,31 @@ http://docs.mongodb.org/manual/tutorial/install-mongodb-on-ubuntu/
 
 ## with ubuntu 13.04 + we need commands
 
-    sudo apt-get install apache2
-    sudo apt-get install libapache2-mod-php5
+    sudo apt-get install apache2,
+    sudo apt-get install libapache2-mod-php5,
 
-    sudo apt-get install php5
-    sudo apt-get install php5-dev
-    sudo apt-get install php-pear
-    sudo apt-get install php5-mongo
-    sudo apt-get install php5-json 
+    sudo apt-get install php5,
+    sudo apt-get install php5-dev,
+    sudo apt-get install php-pear,
+    sudo apt-get install php5-mongo,
+    sudo apt-get install php5-json, ( for json response )
+    sudo apt-get install mongodb-server,
+    sudo apt-get install redis-server
+
 
 ## with ubuntu 13.10 upgrade from 13.04 
 we have some changed from 2.2 to 2.4
 when u upgraded apache 2.2 to 2.4 , all *.ini files has changed , so we need reconfig all *.ini file
-- all config files in `/etc/php5/conf.d` then( this dir need `redis.ini` and `mongo.ini`, if they doesn't exit , lets use this command for make new file `sudo touch redis.ini` - `sudo touch mongo.ini`
+- all config files in `/etc/php5/conf.d` 
 
-in `redis.ini` add this line `extension=redis.so` - and
+        cd /etc/php5/conf.d
+
+then( this dir need `redis.ini` and `mongo.ini`, if they doesn't exit , lets use this command for make new file)
+
+        sudo touch redis.ini
+        sudo touch mongo.ini
+
+in `redis.ini` add this line `extension=redis.so` 
 in `mongo.ini` add there lines
 
     extension=mongo.so
@@ -52,9 +62,15 @@ enable mods with commands
     sudo a2enmod rewrite
     sudo a2enmod headers
 
+
+## with apache 2.4
+add this line `Require all granted` into all vhost files , at `/etc/apache2/sites-available`
+ - insert into <Document></Document>
+
 # 3. Config PHP
-goto `/etc/php5/cli/php.ini` then add this line into php.ini
+goto `/etc/php5/conf.d/php.ini` then add this line into php.ini
     `short_open_tag=On` - php short tag that's allow you use  `<?` tag , ultil full tag `<?php`
+if not eixtst: sudo cp /etc/php5/cli/php.int /etc/php5/conf.d/php.ini
 
 # 4. Config vhost fun.local
 add `fun.local` (copy from `/fun/misc/fun.local` to `/etc/apache2/sites-available`)
@@ -64,17 +80,18 @@ add "127.0.0.1 fun.local" to /etc/hosts ->
 then restart apache-service
     `sudo service apache2 restart`
 
-# 5. Install mongo-php-driver
+# 5. Install php modules/extensions/driver
 
-    git clone https://github.com/mongodb/mongo-php-driver.git
-    (goto foder: mongo-php-driver)
-     
+ https://github.com/mongodb/mongo-php-driver
+ goto `mongo-php-driver`
+   
     phpize
     ./configure
     make
     sudo make install
 
-    enable extension in /etc/php5/conf.d/php.ini by adding
+    sudo gedit /etc/php5/conf.d/php.ini 
+    ### add 2 line
     extension=mongo.so
     extension=redis.so
 
@@ -90,51 +107,24 @@ In phpredis location type some command for building source to php extension ( .s
 
 `git clone https://github.com/nicolasff/phpredis`
  goto `phpredis folder`
- type commands
+type commands
 
     phpize
-    ./configuration
+    ./configure
     make
     make test
     make install
   
 # 8. Setup mongoDB custom version
-   
- http://docs.mongodb.org/manual/tutorial/install-mongodb-on-ubuntu/
+    sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv 7F0CEB10
+    echo 'deb http://downloads-distro.mongodb.org/repo/ubuntu-upstart dist 10gen' | sudo tee /etc/apt/sources.list.d/mongodb.list
+    sudo apt-get update
+    sudo apt-get install mongodb-org
+    apt-get install mongodb-org=2.6.0 mongodb-org-server=2.6.0 mongodb-org-shell=2.6.0 mongodb-org-mongos=2.6.0 mongodb-org-tools=2.6.0
 
     sudo service mongod start
 
 # 9 . Sample vhost file
-
-    <VirtualHost *:80>
-    ServerName fun.local
-    DocumentRoot /var/www/fun/public
-    <Directory />
-         Options            FollowSymLinks
-         AllowOverride      All
-         Order              allow,deny
-         Allow              from all
-         RewriteEngine On
-    </Directory>
-
-
-    <Directory "/var/www/fun/public">
-         Options            Indexes  FollowSymLinks
-         AllowOverride None
-         AllowOverride      All
-         Order              allow,deny
-         Allow              from all
-         RewriteEngine On
-         Require all granted
-    </Directory>
-    AccessFileName     .htaccess
-    SetEnv CODENAME fun
-    SetEnv LANGUAGE vn
-    SetEnv k c65ff8694e5bad1c1a805f5aac721bdf    
-    </VirtualHost>
-
-     
-
 
     <VirtualHost *:80>
     ServerName inventory.local
@@ -166,7 +156,7 @@ In phpredis location type some command for building source to php extension ( .s
     </VirtualHost>
 
 #10 . Install PhpFirebug & Firebug (FireFox)
+Download http://www.firephp.org/DownloadRelease/FirePHPLibrary-FirePHPCore-0.3.2
+copy forder 'FirePHPCore' to '/var/www/fun/library'
 
 
-    pear channel-discover pear.firephp.org
-    pear install firephp/FirePHPCore
