@@ -107,6 +107,36 @@ In phpredis location type some command for building source to php extension ( .s
 # 9 . Sample vhost file
 
     <VirtualHost *:80>
+    ServerName fun.local
+    DocumentRoot /var/www/fun/public
+    <Directory />
+         Options            FollowSymLinks
+         AllowOverride      All
+         Order              allow,deny
+         Allow              from all
+         RewriteEngine On
+    </Directory>
+
+
+    <Directory "/var/www/fun/public">
+         Options            Indexes  FollowSymLinks
+         AllowOverride None
+         AllowOverride      All
+         Order              allow,deny
+         Allow              from all
+         RewriteEngine On
+         Require all granted
+    </Directory>
+    AccessFileName     .htaccess
+    SetEnv CODENAME fun
+    SetEnv LANGUAGE vn
+    SetEnv k c65ff8694e5bad1c1a805f5aac721bdf    
+    </VirtualHost>
+
+     
+
+
+    <VirtualHost *:80>
     ServerName inventory.local
     DocumentRoot /home/steve/Code/git/fun/public
     <Directory />
