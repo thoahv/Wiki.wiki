@@ -17,14 +17,14 @@ http://docs.mongodb.org/manual/tutorial/install-mongodb-on-ubuntu/
 
 ## with ubuntu 13.04 + we need commands
 
-    sudo apt-get install apache2,
-    sudo apt-get install libapache2-mod-php5,
+    sudo apt-get install apache2
+    sudo apt-get install libapache2-mod-php5
 
-    sudo apt-get install php5,
-    sudo apt-get install php5-dev,
-    sudo apt-get install php-pear,
-    sudo apt-get install php5-mongo,
-    sudo apt-get install php5-json, ( for json response )
+    sudo apt-get install php5
+    sudo apt-get install php5-dev
+    sudo apt-get install php-pear
+    sudo apt-get install php5-mongo
+    sudo apt-get install php5-json ( for json response )
 
 ## with ubuntu 13.10 upgrade from 13.04 
 we have some changed from 2.2 to 2.4
