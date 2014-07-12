@@ -2,7 +2,7 @@
 * Phai su dung sudo: `sudo service apahce2 restart`* 
 
 ## 2.  Icon Boostrap Fireofox,.. error: 
-  sudo vim /etc/apache2/sports.conf
+  sudo vim /etc/apache2/ports.conf
    add like: 
 
       <IfModule mod_headers.c>
