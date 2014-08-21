@@ -155,8 +155,54 @@ type commands
     SetEnv LANGUAGE en
     </VirtualHost>
 
+
+
+# 9 . Sample vhost file
+    
+    terminal: cd /etc/apache2/sites-available/
+    Create file: example.local.conf
+    like as:
+
+    <VirtualHost *:80>
+    ServerName inventory.local
+    DocumentRoot /home/steve/Code/git/fun/public
+    <Directory />
+         Options            FollowSymLinks
+         AllowOverride      All
+         Order              allow,deny
+         Allow              from all
+         RewriteEngine On
+    </Directory>
+    <Directory "/home/steve/Code/git/fun/public">
+         Options            Indexes  FollowSymLinks
+         AllowOverride None
+         AllowOverride      All
+         Order              allow,deny
+         Allow              from all
+         RewriteEngine On
+    </Directory>
+    AccessFileName     .htaccess
+    SetEnv CODENAME fun
+    SetEnv SITE inventory
+    SetEnv LAYOUT inventory
+    SetENV ROUTES inventory
+    SetENV PERMISSIONS inventory
+    SetENV DEFINES inventory
+    SetENV DATABASE inventory
+    SetEnv LANGUAGE en
+    </VirtualHost>
+
+
+      terminal: sudo a2ensite example.local.conf
+      Edit file hosts
+      terminal: sudo vim /etc/hosts
+      add line: 127.0.0.1 example.local
+      terminal: sudo service apache2 restart
+
 #10 . Install PhpFirebug & Firebug (FireFox)
 Download http://www.firephp.org/DownloadRelease/FirePHPLibrary-FirePHPCore-0.3.2
 copy forder 'FirePHPCore' to '/var/www/fun/library'
+
+
 
 
