@@ -67,5 +67,16 @@ C. Restore
 
 ***
 
-sourece: http://blogs.lessthandot.com/index.php/datamgmt/dbadmin/mssqlserveradmin/mongodb-backup-and-restore-databases/
+
+*Ubuntu* xem chi tiet tren mongodb.org
+
+
+Backup
+
+mongodump
+
+mongorestore --db NAME_DATABASE dump/DATABASE_BACKUP
+
+
+source: http://blogs.lessthandot.com/index.php/datamgmt/dbadmin/mssqlserveradmin/mongodb-backup-and-restore-databases/
 	
