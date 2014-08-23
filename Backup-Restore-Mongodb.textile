@@ -71,11 +71,10 @@ C. Restore
 *Ubuntu* xem chi tiet tren mongodb.org
 
 
-Backup
-
-mongodump
-
-mongorestore --db NAME_DATABASE dump/DATABASE_BACKUP
+     <pre><code>terminal:
+     backup: mongodump
+     restore: mongorestore --db NAME_DATABASE dump/DATABASE_BACKUP
+</code></pre>
 
 
 source: http://blogs.lessthandot.com/index.php/datamgmt/dbadmin/mssqlserveradmin/mongodb-backup-and-restore-databases/
