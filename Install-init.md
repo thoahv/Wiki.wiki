@@ -17,15 +17,16 @@ http://docs.mongodb.org/manual/tutorial/install-mongodb-on-ubuntu/
 
 ## with ubuntu 13.04 + we need commands
 
-    sudo apt-get install apache2,
-    sudo apt-get install libapache2-mod-php5,
+    sudo apt-get install apache2
+    sudo apt-get install libapache2-mod-php5
 
-    sudo apt-get install php5,
-    sudo apt-get install php5-dev,
-    sudo apt-get install php-pear,
-    sudo apt-get install php5-mongo,
-    sudo apt-get install php5-json, ( for json response )
-    sudo apt-get install mongodb-server,
+    sudo apt-get install php5
+    sudo apt-get install php5-dev
+    sudo apt-get install php-pear
+    sudo apt-get install php5-mongo
+    sudo apt-get install php5-json ( for json response )
+    sudo apt-get install php5-gd (resize image)
+    sudo apt-get install mongodb-server
     sudo apt-get install redis-server
 
 
