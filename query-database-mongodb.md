@@ -58,4 +58,18 @@ OR
      
 	[xem them](https://coderwall.com/p/aymsvw)	
 
+$elemMatch
+
+     { <field>: { $elemMatch: { <query1>, <query2>, ... } } }
+    Eg: 
+    "token": {
+        "0": {
+            "token": "54f6694df62ac4b709eefd3c",
+            "ts": NumberInt(1425434957),
+            "expire": "" 
+           } 
+      } 
+     Query
+    token : {$elemMatch : {token : "54f6694df62ac4b709eefd3c"}}
+
             
