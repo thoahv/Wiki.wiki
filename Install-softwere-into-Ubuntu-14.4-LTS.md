@@ -46,6 +46,10 @@
          Nhu tren Thay doi dong:   echo "uglifyjs $input -o $output" >> tmp  thanh: echo "uglifycss --max-line-len n $input > $output" >> tmp 
 
 
+
+       FIX ERR: sudo ln -s /usr/bin/nodejs /usr/bin/node
+
+
 4. Login google
 
     install: sudo apt-get install php5-curl
