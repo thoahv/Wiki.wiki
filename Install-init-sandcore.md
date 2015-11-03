@@ -29,6 +29,8 @@ http://docs.mongodb.org/manual/tutorial/install-mongodb-on-ubuntu/
     sudo apt-get install mongodb-server
     sudo apt-get install redis-server
     sudo apt-get install sendmail
+    sudo apt-get install git
+    sudo apt-get install php5-curl
 
 
 ## with ubuntu 13.10 upgrade from 13.04 
