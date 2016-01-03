@@ -14,3 +14,13 @@ install php-reids
      Parse to : C:/xampp/php/ext
      php.ini add extension=php_redis.dll
 
+
+
+install php-mongodb
+
+
+     download: php_mongo-1.6.11-5.6-ts-vc11-x86
+     Copy: php_mongo.dll 
+     Parse to : C:/xampp/php/ext
+     php.ini add extension=php_mongo.dll
+
