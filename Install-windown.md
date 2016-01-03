@@ -24,3 +24,10 @@ install php-mongodb
      Parse to : C:/xampp/php/ext
      php.ini add extension=php_mongo.dll
 
+
+
+run
+
+
+     terminal 1: C:\mongodb\bin\mongod.exe
+     terminal 2: C:\mongodb\bin\mongo.exe
