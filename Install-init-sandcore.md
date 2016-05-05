@@ -100,6 +100,10 @@ then restart apache-service
     extension=mongo.so
     extension=redis.so
 
+or
+
+   sudo pecl install mongo
+
 # 6.Install github for Ubuntu
 
 In commands line type this
