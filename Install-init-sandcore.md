@@ -1,7 +1,7 @@
 1. apt-get install PACKAGENAME
 2. apt-cache search PACKAGENAME
 CENTOS
- sudo setsebool -P httpd_can_network_connect=1
+   sudo setsebool -P httpd_can_network_connect=1
 
 # 1. install OS software
 
@@ -90,7 +90,7 @@ then restart apache-service
 
  https://github.com/mongodb/mongo-php-driver
  goto `mongo-php-driver`
-   
+   CENTOS :git submodule update --init
     phpize
     ./configure
     make
