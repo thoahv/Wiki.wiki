@@ -33,6 +33,7 @@ http://docs.mongodb.org/manual/tutorial/install-mongodb-on-ubuntu/
     sudo apt-get install git
     sudo apt-get install php5-curl
     sudo apt-get install vim
+    php5-mcrypt
 
 
 ## with ubuntu 13.10 upgrade from 13.04 
