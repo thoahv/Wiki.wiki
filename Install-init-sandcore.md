@@ -259,3 +259,11 @@ copy forder 'FirePHPCore' to '/var/www/fun/library'
 
 
 5.http://kvz.io/blog/2009/01/09/create-daemons-in-php/
+
+
+#11 . Lỗi
+
+    Failed to fetch http://security.ubuntu.com/ubuntu/pool/main/m/mysql-5.5/mysql-common_5.5.3
+
+    sudo do-release-upgrade
+
