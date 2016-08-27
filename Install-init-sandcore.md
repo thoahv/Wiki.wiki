@@ -266,4 +266,8 @@ copy forder 'FirePHPCore' to '/var/www/fun/library'
     Failed to fetch http://security.ubuntu.com/ubuntu/pool/main/m/mysql-5.5/mysql-common_5.5.3
 
     sudo do-release-upgrade
+    Lỗi không chạy Job 
+    
+    Enable pcntl và chạy câu lện job bằng terminal để xem log
+
 
