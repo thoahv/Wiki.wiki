@@ -106,6 +106,13 @@ or
 
    sudo pecl install mongo
 
+or (redis)
+
+
+    - sudo apt-add-repository -y ppa:ondrej/php
+    - sudo apt-get update
+    - sudo apt-get install php-redis
+
 # 6.Install github for Ubuntu
 
 In commands line type this
