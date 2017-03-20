@@ -106,12 +106,7 @@ or
 
    sudo pecl install mongo
 
-or (redis)
 
-
-    - sudo apt-add-repository -y ppa:ondrej/php
-    - sudo apt-get update
-    - sudo apt-get install php-redis
 
 # 6.Install github for Ubuntu
 
@@ -132,6 +127,13 @@ type commands
     make
     make test
     make install
+
+or (redis)
+
+
+    - sudo apt-add-repository -y ppa:ondrej/php
+    - sudo apt-get update
+    - sudo apt-get install php-redis
   
 # 8. Setup mongoDB custom version
     sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv 7F0CEB10
