@@ -134,6 +134,14 @@ or (redis)
     - sudo apt-add-repository -y ppa:ondrej/php
     - sudo apt-get update
     - sudo apt-get install php-redis
+
+Centos
+
+
+    yum --enablerepo=epel -y install php-pecl-redis
+    OR 
+    yum --enablerepo=epel -y install php56w-pecl-redis
+   
   
 # 8. Setup mongoDB custom version
     sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv 7F0CEB10
