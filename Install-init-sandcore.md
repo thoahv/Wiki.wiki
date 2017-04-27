@@ -107,6 +107,16 @@ or
    sudo pecl install mongo
 
 
+   Centos
+
+
+    sudo yum install php-pear
+    sudo yum install php56-devel
+    sudo yum install gcc
+    sudo yum install openssl-devel
+    sudo pecl install mongodb
+
+
 
 # 6.Install github for Ubuntu
 
